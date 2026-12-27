@@ -1,0 +1,6 @@
+# Packet Tracer backups and system files
+*.pkt~
+*.bak
+Thumbs.db
+.DS_Store
+desktop.ini
